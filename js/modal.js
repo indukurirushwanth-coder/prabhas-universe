@@ -18,7 +18,7 @@ function openModal(id) {
   document.getElementById('modalInfo').innerHTML = `
     <div><i class="fas fa-calendar-alt"></i> <span>${m.release}</span></div>
     <div><i class="fas fa-clock"></i> <span>${m.runtime ? m.runtime + ' min' : 'TBA'}</span></div>
-    <div><i class="fas fa-coins"></i> <span>₹${m.budget}Cr</span></div>
+    <div><i class="fas fa-coins"></i> <span>₹${m.budget ? m.budget + 'Cr' : 'TBA'}</span></div>
     <div><i class="fas fa-trophy"></i> <span>₹${m.boxOffice ? m.boxOffice + 'Cr' : 'TBA'}</span></div>
     <div><i class="fas fa-music"></i> <span>${m.music}</span></div>
     <div><i class="fas fa-globe"></i> <span>${m.language}</span></div>

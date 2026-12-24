@@ -42,7 +42,21 @@ prabhas-universe/
 │   ├── modal.js        # Movie detail modal + gallery lightbox
 │   └── app.js          # Nav, search, filters, scroll effects
 └── assets/             # Static assets
+    └── images/prabhas/ # Latest pics (see credits below)
 ```
+
+## 📸 Image Credits
+
+The "Latest Pics" in the gallery (`assets/images/prabhas/`) are from **Wikimedia Commons**:
+
+| File | Source | License | Author |
+|---|---|---|---|
+| `prabhas-jp-kalki-2024.jpg` | [Prabhas and JP.jpg](https://commons.wikimedia.org/wiki/File:Prabhas_and_JP.jpg) | CC BY-SA 4.0 | Jaiprakash.jp |
+| `prabhas-deepika-kalki-launch-2024.jpg` | [Prabhas and Deepika Padukone at launch event in Mumbai.jpg](https://commons.wikimedia.org/wiki/File:Prabhas_and_Deepika_Padukone_at_launch_event_in_Mumbai.jpg) | CC BY 3.0 | Bollywood Hungama |
+| `prabhas-comic-con-2023.jpg` | [Prabhas by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Prabhas_by_Gage_Skidmore.jpg) | CC BY-SA 3.0 | Gage Skidmore |
+| `prabhas-saaho-pre-release.jpg` | [Prabhas at Saaho Pre release event (cropped).jpg](https://commons.wikimedia.org/wiki/File:Prabhas_at_Saaho_Pre_release_event_(cropped).jpg) | CC BY 3.0 | Bollywood Hungama |
+| `prabhas-saaho-austria-shoot-2019.jpg` | [Sahoo Song Shoot in Austria .jpg](https://commons.wikimedia.org/wiki/File:Sahoo_Song_Shoot_in_Austria_.jpg) | CC BY-SA 4.0 | Jenishh |
+| `prabhas-baahubali-set.jpg` | [Bahubali With Prabhas.jpg](https://commons.wikimedia.org/wiki/File:Bahubali_With_Prabhas.jpg) | CC BY-SA 4.0 | Sabu cyril |
 
 ## 🚀 Getting Started
 

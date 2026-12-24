@@ -48,6 +48,13 @@ document.getElementById('navToggle').addEventListener('click', () => {
 
 // ─── PHOTO GALLERY ───
 const galleryImages = [
+  // ─── LATEST PICS (recent events, local copies in assets/images/prabhas) ───
+  { cat:'all', title:'Prabhas — Kalki 2898 AD (2024)', src:'assets/images/prabhas/prabhas-jp-kalki-2024.jpg' },
+  { cat:'all', title:'Prabhas & Deepika — Kalki 2898 AD Launch (2024)', src:'assets/images/prabhas/prabhas-deepika-kalki-launch-2024.jpg' },
+  { cat:'all', title:'Prabhas — San Diego Comic-Con (2023)', src:'assets/images/prabhas/prabhas-comic-con-2023.jpg' },
+  { cat:'all', title:'Prabhas — Saaho Pre-release Event', src:'assets/images/prabhas/prabhas-saaho-pre-release.jpg' },
+  { cat:'all', title:'Prabhas — Saaho Song Shoot, Austria (2019)', src:'assets/images/prabhas/prabhas-saaho-austria-shoot-2019.jpg' },
+  { cat:'all', title:'Prabhas — On the Baahubali Set', src:'assets/images/prabhas/prabhas-baahubali-set.jpg' },
   { cat:'all', title:'Prabhas', src:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGuvhINbjlfU5dkX3l_PZWqZXOaadxGKkMUACXyBDk6A&s=10' },
   { cat:'all', title:'Prabhas', src:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUXUlQTEUnkMCeWbshFDeSNSA3aDyFxK8UTIfI7pQ-BA&s=10' },
   { cat:'all', title:'Prabhas', src:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzgETTwIR3gWa6KamLChi-tamqeBTJZhcFc_F3IfPTXg&s=10' },
