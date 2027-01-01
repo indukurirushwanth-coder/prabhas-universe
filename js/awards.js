@@ -15,6 +15,7 @@ const awards = [
   { award:'Zee Cine Award', category:'Best International Icon', film:'Baahubali 2: The Conclusion', year:2018, result:'won', icon:'fas fa-globe' },
   { award:'Indian Film Festival of Melbourne', category:'Best Actor', film:'Kalki 2898 AD', year:2024, result:'won', icon:'fas fa-video' },
   { award:'Russian Audience Heart Award', category:'International Audience Honour', film:'—', year:2020, result:'won', icon:'fas fa-heart', note:'A distinction previously held by Raj Kapoor' },
+  { award:'GAMA Award', category:'Global Indian Cinema Icon', film:'—', year:2024, result:'won', icon:'fas fa-earth-asia' },
 
   // ── NOMINATIONS ──
   { award:'Filmfare Award South', category:'Best Actor – Telugu', film:'Varsham', year:2004, result:'nom', icon:'fas fa-film' },
