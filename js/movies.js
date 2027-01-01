@@ -26,7 +26,7 @@ const movies = [
   { id:25, title:'Kannappa', year:2025, poster:'https://upload.wikimedia.org/wikipedia/en/e/ed/Kannappa_(film).jpg', genres:['Action','Epic','Mythology'], category:'action', badge:'Cameo', badgeClass:'badge-cult', director:'Mukesh Kumar Singh', costars:['Vishnu Manchu','Mohan Babu'], synopsis:'Prabhas appears in a special cameo as Rudra in this epic mythological film based on the legend of Kannappa, the greatest devotee of Lord Shiva.', dialogue:'అన్ని ప్రయత్నాలు చేసావుగా... ఆఖరి ప్రయత్నంగా శివుడిని అడుగు. మనసారా అడిగితే కాదనడులే... భోళా శంకర్!', trailer:'https://www.youtube.com/results?search_query=Kannappa+2025+Prabhas+trailer', release:'25 Apr 2025', budget:100, boxOffice:80, runtime:155, music:'Stephen Devassy', language:'Telugu', ott:'Amazon Prime Video' },
   { id:26, title:'The RajaSaab', year:2026, poster:'https://upload.wikimedia.org/wikipedia/en/9/9e/The_RajaSaab_poster.jpg', genres:['Horror','Comedy','Romance'], category:'vintage', badge:'Hit', badgeClass:'badge-hit', director:'Maruthi Dasari', costars:['Nidhhi Agerwal','Riddhi Kumar'], synopsis:'A horror-comedy-romance where Prabhas plays Raju aka Raja Saab, who returns to his ancestral home and encounters supernatural forces with a humorous twist.', dialogue:'స్టార్ ఫైట్ స్టార్ట్స్... స్టార్ టు స్టార్... స్టార్ వార్స్!', trailer:'https://www.youtube.com/watch?v=wT4HcYAeV5U', release:'9 Jan 2026', budget:150, boxOffice:0, runtime:155, music:'Thaman S', language:'Telugu, Hindi', ott:'JioHotstar' },
   { id:27, title:'Fauzi', year:2026, poster:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0DKFjCSsAyTXiCZJi-_tZIZngYEq5mLz5Toi_XuHqfQ&s=10', genres:['Action','Period','War'], category:'action', badge:'Upcoming', badgeClass:'badge-blockbuster', director:'Hanu Raghavapudi', costars:['Imanvi','Mithun Chakraborty','Anupam Kher','Jaya Prada'], synopsis:'Set in 1940s colonial India, a fierce soldier fights alone against the British Raj in this epic period action drama — the bravest tale from the hidden chapters of Indian history.', dialogue:'ఒంటరిగా పోరాడే సైన్యం.', trailer:'https://www.youtube.com/results?search_query=Fauzi+2026+Prabhas+trailer', release:'3 Dec 2026', budget:200, boxOffice:0, runtime:0, music:'Vishal Chandrasekhar', language:'Telugu, Hindi, Tamil' },
-  { id:28, title:'Spirit', year:2027, poster:'https://c.ndtvimg.com/2026-01/jveg6so4_ggg_625x300_01_January_26.jpeg', genres:['Action','Crime','Drama'], category:'action', badge:'Upcoming', badgeClass:'badge-blockbuster', director:'Sandeep Reddy Vanga', costars:['Triptii Dimri','Vivek Oberoi','Prakash Raj','Kanchana'], synopsis:'An angry young police officer behind bars takes on a mighty mafia syndicate in this raw, intense action drama from the director of Animal.', dialogue:'చిన్నప్పటి నుంచి నాకు ఒక చెడ్డ అలవాటు ఉంది.', trailer:'https://www.youtube.com/results?search_query=Spirit+2027+Prabhas+trailer', release:'05 Mar 2027', budget:300, boxOffice:0, runtime:0, music:'Harshavardhan Rameshwar', language:'Telugu, Hindi, Tamil' },
+  { id:28, title:'Spirit', year:2027, poster:'https://c.ndtvimg.com/2026-01/jveg6so4_ggg_625x300_01_January_26.jpeg', genres:['Action','Crime','Drama'], category:'action', badge:'Upcoming', badgeClass:'badge-blockbuster', director:'Sandeep Reddy Vanga', costars:['Triptii Dimri','Vivek Oberoi','Prakash Raj','Kanchana'], synopsis:'An angry young police officer behind bars takes on a mighty mafia syndicate in this raw, intense action drama from the director of Animal.', dialogue:'చిన్నప్పటి నుంచి నాకు ఒక చెడ్డ అలవాటు ఉంది.', teaser:'oNDlHQ0JIcQ', trailer:'https://www.youtube.com/results?search_query=Spirit+2027+Prabhas+trailer', release:'05 Mar 2027', budget:300, boxOffice:0, runtime:0, music:'Harshavardhan Rameshwar', language:'Telugu, Hindi, Tamil' },
   { id:29, title:'Salaar: Part 2 \u2013 Shouryaanga Parvam', year:2026, poster:'https://upload.wikimedia.org/wikipedia/en/a/a6/Salaar_Part_1_%E2%80%93_Ceasefire.jpg', genres:['Action','Dystopian'], category:'action', badge:'Upcoming', badgeClass:'badge-blockbuster', director:'Prashanth Neel', costars:['Prithviraj','Shruti Haasan'], synopsis:'The brutal conclusion to the Salaar saga \u2014 Deva and Vardha\'s friendship faces its ultimate test as the Khansaar war reaches its explosive climax.', dialogue:'నేను శాంతిని కాదు — నేను యుద్ధాన్ని.', trailer:'https://www.youtube.com/results?search_query=Salaar+Part+2+trailer', release:'TBA', budget:400, boxOffice:0, runtime:0, music:'Ravi Basrur', language:'Telugu, Kannada, Hindi, Tamil' },
   { id:30, title:'Kalki 2', year:2027, poster:'https://upload.wikimedia.org/wikipedia/en/4/4c/Kalki_2898_AD.jpg', genres:['Sci-Fi','Action','Epic'], category:'action', badge:'Upcoming', badgeClass:'badge-blockbuster', director:'Nag Ashwin', costars:['Deepika Padukone','Amitabh Bachchan','Kamal Haasan'], synopsis:'The prophesied saviour returns as the dark forces of Kali rise again. The sequel to India\'s most ambitious sci-fi epic continues the battle for humanity\'s future.', dialogue:'ప్రతి అంతం ఒక కొత్త ప్రారంభం.', trailer:'https://www.youtube.com/results?search_query=Kalki+2+trailer', release:'TBA', budget:700, boxOffice:0, runtime:0, music:'Santhosh Narayanan', language:'Telugu, Hindi, Tamil, English' },
   { id:31, title:'The RajaSaab 2', year:2027, poster:'https://upload.wikimedia.org/wikipedia/en/9/9e/The_RajaSaab_poster.jpg', genres:['Horror','Comedy','Romance'], category:'action', badge:'Upcoming', badgeClass:'badge-blockbuster', director:'Maruthi Dasari', costars:['Nidhhi Agerwal','Riddhi Kumar'], synopsis:'Raja Saab returns to his ancestral home where darker supernatural forces await. The horror-comedy-romance franchise expands with more thrills, laughs, and chills.', dialogue:'భయమూ సరదా కలిసొచ్చే కథ.', trailer:'https://www.youtube.com/results?search_query=The+RajaSaab+2+trailer', release:'TBA', budget:200, boxOffice:0, runtime:0, music:'Thaman S', language:'Telugu, Hindi' },
@@ -55,7 +55,7 @@ function renderMovies(filter='all', query='') {
   }
   grid.innerHTML = filtered.map((m, i) => `
     <div class="movie-card fade-in" data-id="${m.id}" style="transition-delay:${i * 0.04}s;animation-delay:${i * 0.04}s">
-      <div class="poster-wrap">
+      <div class="poster-wrap" data-teaser="${m.teaser || ''}">
         <img src="${m.poster}" alt="${m.title}" loading="lazy" />
         <div class="poster-overlay">
           <div class="overlay-text">
@@ -63,6 +63,13 @@ function renderMovies(filter='all', query='') {
             <span><i class="fas fa-info-circle"></i> Details</span>
           </div>
         </div>
+        ${m.teaser ? `
+          <button class="teaser-btn" type="button" aria-label="Play ${m.title} teaser">
+            <i class="fas fa-play"></i> Watch Teaser
+          </button>
+          <div class="teaser-player"></div>
+          <button class="teaser-close" type="button" aria-label="Close teaser"><i class="fas fa-times"></i></button>
+        ` : ''}
       </div>
       <div class="card-body">
         <div class="title-row">
@@ -80,6 +87,31 @@ function renderMovies(filter='all', query='') {
   grid.querySelectorAll('.movie-card').forEach(card => {
     observer.observe(card);
     card.addEventListener('click', () => openModal(Number(card.dataset.id)));
+  });
+
+  grid.querySelectorAll('.teaser-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const wrap = btn.closest('.poster-wrap');
+      const id = wrap.dataset.teaser;
+      if (!id) return;
+      wrap.querySelector('.teaser-player').innerHTML =
+        `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Official teaser" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      wrap.classList.add('teaser-active');
+    });
+  });
+
+  grid.querySelectorAll('.teaser-close').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const wrap = btn.closest('.poster-wrap');
+      wrap.classList.remove('teaser-active');
+      wrap.querySelector('.teaser-player').innerHTML = '';
+    });
+  });
+
+  grid.querySelectorAll('.teaser-active, .teaser-player, .teaser-close').forEach(el => {
+    el.addEventListener('click', e => e.stopPropagation());
   });
 }
 
